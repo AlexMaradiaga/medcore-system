@@ -132,7 +132,7 @@ class DoctorController extends Controller
     {
         try {
             $validated = $request->validate([
-                'horarios'                  => 'required|array',
+                'horarios'                  => 'present|array',
                 'horarios.*.dia_semana'     => 'required|integer|min:1|max:7',
                 'horarios.*.hora_inicio'    => 'required|string',
                 'horarios.*.hora_fin'       => 'required|string',
